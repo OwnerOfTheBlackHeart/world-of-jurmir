@@ -61,6 +61,7 @@ export const undestenNav = [
     new PageInfo(undefined, "enemies/merfolk/merfolk-cleric.html", "Merfolk Cleric", "merfolk-cleric"),
     new PageInfo(undefined, "enemies/merfolk/merfolk-sorcerer.html", "Merfolk Sorcerer", "merfolk-sorcerer"),
     new PageInfo(undefined, "enemies/dragons/protogod-wyvern.html", "Protogod Wyvern", "protogod-wyvern"),
+    new PageInfo(undefined, "enemies/animals/dire-dire-wolf.html", "Dire-Dire Wolf", "dire-dire-wolf"),
     new PageInfo(undefined, "enemies/aberrations/aberration-dragon-very-young.html", "Aberration Dragon, Very Young", "aberration-dragon-very-young"),
     new PageInfo(undefined, "enemies/aberrations/aberration-dragon-juvenile.html", "Aberration Dragon, Juvenile", "aberration-dragon-juvenile"),
     new PageInfo(undefined, "enemies/aberrations/mimic-armor.html", "Dread Aberromancer", "mimic-armor"),

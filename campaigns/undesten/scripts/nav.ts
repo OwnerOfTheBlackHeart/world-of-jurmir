@@ -75,6 +75,8 @@ export const undestenNav = [
 
 	new PageInfo(undefined, "enemies/dragons/protogod-wyvern.html", "Protogod Wyvern", "protogod-wyvern"),
 
+	new PageInfo(undefined, "enemies/animals/dire-dire-wolf.html", "Dire-Dire Wolf", "dire-dire-wolf"),
+
 	new PageInfo(
 		undefined,
 		"enemies/aberrations/aberration-dragon-very-young.html",
