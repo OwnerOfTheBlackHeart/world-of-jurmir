@@ -43,12 +43,16 @@ class TableOfContents extends HTMLElement {
 		console.log(this.headers);
 
 		// Create the ordered list elements
+		const innerDiv: HTMLDivElement = document.createElement("div");
 		let currentNode: HTMLElement = document.createElement("ol");
 		let currentItem: HTMLLIElement;
 		let currentAnchor: HTMLAnchorElement;
 		let lastEntry = { level: 0 } as HeaderEntry;
 
-		this.appendChild(currentNode);
+		innerDiv.classList.add("table-of-contents-container");
+
+		this.appendChild(innerDiv);
+		innerDiv.appendChild(currentNode);
 
 		for (let header of this.headers) {
 			currentItem = document.createElement("li");

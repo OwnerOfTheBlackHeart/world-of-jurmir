@@ -21,11 +21,14 @@ class TableOfContents extends HTMLElement {
             throw new Error("Failed to create headers list for ap-table-of-contents");
         }
         console.log(this.headers);
+        const innerDiv = document.createElement("div");
         let currentNode = document.createElement("ol");
         let currentItem;
         let currentAnchor;
         let lastEntry = { level: 0 };
-        this.appendChild(currentNode);
+        innerDiv.classList.add("table-of-contents-container");
+        this.appendChild(innerDiv);
+        innerDiv.appendChild(currentNode);
         for (let header of this.headers) {
             currentItem = document.createElement("li");
             currentAnchor = document.createElement("a");

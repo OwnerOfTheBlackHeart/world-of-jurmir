@@ -441,3 +441,67 @@ span[redacted] {
 .left-hand-image-container > * > p:first-child {
 	margin-top: 0;
 }
+
+ap-table-of-contents {
+	display: block;
+
+	position: sticky;
+	right: 0px;
+	top: 0px;
+	height: 0;
+	overflow: visible;
+	z-index: 1000;
+}
+
+ap-table-of-contents * {
+	box-sizing: border-box;
+}
+
+.table-of-contents-container {
+	margin: 0.5rem;
+	padding: 0.5rem;
+	display: inline-block;
+
+	position: relative;
+	left: calc(100% - 320px);
+	top: 0px;
+
+	border: 1px solid black;
+	background-color: #80808070;
+
+	width: 300px;
+
+	overflow-x: hidden;
+	overflow-wrap: break-word;
+	white-space: normal;
+}
+
+ap-table-of-contents ol {
+	margin: 0;
+	padding: 0;
+	/*margin-left: 1rem;*/
+
+	padding-inline-start: 1rem;
+
+	width: 100%;
+	height: auto;
+	word-wrap: break-word;
+	white-space: normal;
+}
+
+ap-table-of-contents li {
+	min-width: 0;
+	margin-top: 0;
+
+	width: 100%;
+	height: auto;
+	word-wrap: break-word;
+	white-space: normal;
+}
+
+ap-table-of-contents a {
+	width: 100%;
+	height: auto;
+	word-wrap: break-word;
+	white-space: normal;
+}
