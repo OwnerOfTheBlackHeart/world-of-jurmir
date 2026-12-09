@@ -420,15 +420,15 @@ span[redacted] {
 	width: 100%;
 }
 
-.left-hand-image-container > img,
-.left-hand-image-container > ul,
-.left-hand-image-container > ol,
-.left-hand-image-container > p {
+.left-hand-image-container > img {
 	display: inline-block;
 	flex: 0 0;
 }
 
-.left-hand-image-container > div {
+.left-hand-image-container > div,
+.left-hand-image-container > ul,
+.left-hand-image-container > ol,
+.left-hand-image-container > p {
 	display: inline-block;
 	flex: 1 0;
 }
@@ -470,8 +470,10 @@ ap-table-of-contents * {
 	background-color: #80808070;
 
 	width: 300px;
+	height: calc(100vh - 145px);
 
 	overflow-x: hidden;
+	overflow-y: auto;
 	overflow-wrap: break-word;
 	white-space: normal;
 }
