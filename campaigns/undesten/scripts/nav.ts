@@ -360,6 +360,10 @@ export const undestenNav = [
 	new PageInfo(undefined, "images/undesten/roamers/gyrd-krakidottir.jpg", "", "gyrd-krakidottir-img", true),
 	new PageInfo(undefined, "images/undesten/roamers/herkja-hedindottir.jpg", "", "herkja-hedindottir-img", true),
 	new PageInfo(undefined, "images/undesten/roamers/clara-hottdottir.jpg", "", "clara-hottdottir-img", true),
+	new PageInfo(undefined, "images/undesten/roamers/sophia-smith.jpg", "", "sophia-smith-img", true),
+	new PageInfo(undefined, "images/undesten/roamers/skuf-gnupasson.jpg", "", "skuf-gnupasson-img", true),
+	new PageInfo(undefined, "images/undesten/roamers/maia-taylor.jpg", "", "maia-taylor-img", true),
+	new PageInfo(undefined, "images/undesten/roamers/ione.jpg", "", "ione-img", true),
 
 	new PageInfo(undefined, "images/undesten/monster-hunters/the-chosen-ones/amelia.jpg", "", "amelia-img", true),
 	new PageInfo(undefined, "images/undesten/monster-hunters/the-chosen-ones/aurora.jpg", "", "aurora-img", true),
