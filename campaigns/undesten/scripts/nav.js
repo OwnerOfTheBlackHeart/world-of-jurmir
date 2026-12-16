@@ -76,6 +76,8 @@ export const undestenNav = [
     new PageInfo(undefined, "enemies/humanoids/aasimar-paladin.html", "Aasimar Paladin", "aasimar-paladin"),
     new PageInfo(undefined, "enemies/humanoids/catfolk-thug.html", "Catfolk Thug", "catfolk-thug"),
     new PageInfo(undefined, "enemies/humanoids/batling.html", "Batling", "batling"),
+    new PageInfo(undefined, "enemies/humanoids/emperor-cobra.html", "Emperor Cobra Cultist", "emperor-cobra-cultist"),
+    new PageInfo(undefined, "enemies/humanoids/constrictor-warrior.html", "Constrictor Warrior", "constrictor-warrior"),
     new PageInfo(undefined, "enemies/cultists/hecks-hounds/zoes-hellhound.html", "Heck's Hounds Hellhound", "zoes-hellhound"),
     new PageInfo(undefined, "enemies/cultists/hecks-hounds/zoes-silverwolf.html", "Heck's Hounds Silverwolf", "zoes-silverwolf"),
     new PageInfo(undefined, "enemies/cultists/red-king/catfolk-cultist.html", "Catfolk Cultist", "catfolk-cultist"),
