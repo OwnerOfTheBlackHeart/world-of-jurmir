@@ -84,6 +84,7 @@ export const undestenNav = [
     new PageInfo(undefined, "enemies/cultists/iron-serpents/serpent-neophyte-crossbow.html", "Iron Serpent Neophyte, crossbow", "serpent-neophyte-crossbow"),
     new PageInfo(undefined, "enemies/cultists/iron-serpents/serpent-warrior.html", "Iron Serpent Warrior", "serpent-warrior"),
     new PageInfo(undefined, "enemies/cultists/iron-serpents/fidia.html", "Fidia, Werecobra", "fidia"),
+    new PageInfo(undefined, "enemies/cultists/iron-serpents/fidia-companion.html", "Dilitiria, Animal Companion of Fidia", "fidia-companion"),
     new PageInfo(undefined, "enemies/cultists/red-king/catfolk-cultist.html", "Catfolk Cultist", "catfolk-cultist"),
     new PageInfo(undefined, "enemies/cultists/red-king/dwarf-cultist.html", "Dwarf Cultist", "dwarf-cultist"),
     new PageInfo(undefined, "enemies/cultists/red-king/elf-cultist.html", "Elf Cultist", "elf-cultist"),
