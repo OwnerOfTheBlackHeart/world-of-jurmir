@@ -34,6 +34,7 @@ export const undestenNav = [
     new PageInfo(undefined, "locations/deadlands/skycruiser.html", "Skycruiser", "skycruiser"),
     new PageInfo(undefined, "locations/mountain-top/dellar.html", "Dellar, Druidic Breadbasket", "dellar"),
     new PageInfo(undefined, "locations/mountain-top/grimvik.html", "Grimvik, Dwarven Trade Town", "grimvik"),
+    new PageInfo(undefined, "locations/iron-serpents/nabun.html", "Nabun, Ohtluh's Toll Fortress", "nabun"),
     new PageInfo(undefined, "locations/player/iirie-complex.html", "Iirie Complex", "iirie-complex"),
     new PageInfo(undefined, "locations/player/miris-palace.html", "Miri's Palace", "miris-palace"),
     new PageInfo(undefined, "locations/player/coal-bin.html", "The Coal Bin", "coal-bin"),
